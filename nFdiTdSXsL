@@ -1,0 +1,24 @@
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Find the maximum number in the list
+max_number = max(numbers)
+print(f"The maximum number is: {max_number}")
+
+# Sort the list in descending order
+numbers.sort(reverse=True)
+print(f"The list in descending order: {numbers}")
+
+# Shuffle the list
+random.shuffle(numbers)
+print(f"The shuffled list: {numbers}")
+
+# Calculate the sum of all numbers in the list
+total_sum = sum(numbers)
+print(f"The total sum of numbers: {total_sum}")
+
+# Generate a random number
+random_number = random.uniform(0, 1)
+print(f"A random number between 0 and 1: {random_number}")
